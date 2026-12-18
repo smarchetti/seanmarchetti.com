@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Brain",
+  title: "Next.js template",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
