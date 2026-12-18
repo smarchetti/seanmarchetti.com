@@ -1,53 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { fanFragment } from "./fan-shaders";
 import { createQuad, readInk } from "./gl";
 import styles from "./page.module.css";
-
-const fragment = `
-precision highp float;
-uniform float uTime;
-uniform vec2 uCenter;
-uniform float uRadius;
-uniform float uAlpha;
-uniform vec3 uInk;
-uniform float uDpr;
-
-const float N = 96.0;
-const float TAU = 6.28318530718;
-
-float hash(float n) {
-  return fract(sin(n * 127.1 + 11.3) * 43758.5453);
-}
-
-void main() {
-  vec2 d = gl_FragCoord.xy - uCenter;
-  float r = length(d);
-  float R = uRadius;
-  float rn = clamp(r / R, 0.0, 1.0);
-
-  float twist = 0.55 * (1.0 - rn) * (1.0 - rn);
-  float spacing = TAU / N;
-  float theta = atan(d.y, d.x) - uTime * 0.035 - twist;
-  float index = floor(theta / spacing + 0.5);
-  float seed = hash(mod(index, N));
-  float len = R * (0.78 + 0.22 * seed);
-  float across = abs(theta - index * spacing) * r;
-
-  float line = 1.0 - smoothstep(0.35 * uDpr, 1.1 * uDpr, across);
-  line *= step(r, len) * smoothstep(R * 0.03, R * 0.35, r) * 0.2;
-
-  float pulse = 0.35 + 0.65 * (0.5 + 0.5 * sin(uTime * 1.6 + seed * TAU));
-  float dot = 1.0 - smoothstep(1.0 * uDpr, 2.0 * uDpr, length(vec2(r - len, across)));
-  dot *= pulse;
-
-  float glow = 0.16 * exp(-r / (R * 0.12));
-  float core = 1.0 - smoothstep(1.6 * uDpr, 2.6 * uDpr, r);
-
-  float a = clamp(line + dot + glow + core, 0.0, 1.0) * uAlpha;
-  gl_FragColor = vec4(uInk * a, a);
-}
-`;
 
 function scrollProgress(track: HTMLElement, reduced: boolean) {
   const room = track.offsetHeight - window.innerHeight;
@@ -81,9 +37,9 @@ export function Fan({ trackId }: { trackId: string }) {
     const canvas = canvasRef.current;
     const track = document.getElementById(trackId);
     if (!canvas || !track) return;
-    const quad = createQuad(canvas, fragment);
+    const quad = createQuad(canvas, fanFragment);
     if (!quad) return;
-    const { gl, uniform: u, draw: paint } = quad;
+    const { gl, uniform: u, draw: paint, dispose } = quad;
 
     const uTime = u("uTime");
     const uCenter = u("uCenter");
@@ -186,6 +142,7 @@ export function Fan({ trackId }: { trackId: string }) {
     scheme.addEventListener("change", onScheme);
 
     return () => {
+      dispose();
       cancelAnimationFrame(frame);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onResize);

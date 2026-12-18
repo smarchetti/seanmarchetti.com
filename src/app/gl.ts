@@ -39,7 +39,12 @@ export function createQuad(canvas: HTMLCanvasElement, fragment: string) {
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
-  return { gl, uniform, draw };
+  const dispose = () => {
+    gl.deleteProgram(program);
+    gl.deleteShader(vs);
+    gl.deleteShader(fs);
+  };
+  return { gl, uniform, draw, dispose };
 }
 
 export function readInk() {
