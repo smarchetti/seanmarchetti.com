@@ -20,7 +20,7 @@ It's Sean's own page, so it's the authoritative source for his identity and link
 
 ## Capabilities and Constraints
 
-- One page, no navigation, no forms, no analytics requirement stated.
+- One page, no navigation, no forms. Page views are tracked with Vercel Web Analytics (`@vercel/analytics`), added 2026-12-18.
 - Built with Next.js 16 (App Router), React 19, Tailwind 4 and ui-sdk (`@ui-sdk/react`).
 - Links: GitHub (https://github.com/smarchetti), X (https://x.com/smarchetti), LinkedIn (https://www.linkedin.com/in/seanmarchetti/).
 - No email address is published.
