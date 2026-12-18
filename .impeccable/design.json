@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T14:57:03+00:00",
+  "title": "Design System: Sean Marchetti",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Void Black",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Specimen White",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Graphite Gray",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Rule Gray",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "crosshair": {
+        "role": "neutral",
+        "displayName": "Crosshair Gray",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "cell-hover": {
+        "role": "neutral",
+        "displayName": "Cell Shade",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "ground-light": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "ink-light": {
+        "role": "neutral",
+        "displayName": "Carbon Ink",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "muted-light": {
+        "role": "neutral",
+        "displayName": "Slate Gray",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "hairline-light": {
+        "role": "neutral",
+        "displayName": "Fog Rule",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "crosshair-light": {
+        "role": "neutral",
+        "displayName": "Ash Crosshair",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "cell-hover-light": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#3d3d3d",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#a1a1a1",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name only, once per page, one word per line, bottom-left in its cell."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (Work); at most half the display size."
+      },
+      "title-lg": {
+        "displayName": "Title Large",
+        "purpose": "Company names in the timeline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Link labels inside link cells; set solid (line-height 1) beside the arrow."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Job titles in the timeline, muted."
+      },
+      "label": {
+        "displayName": "Label (Mono)",
+        "purpose": "Link hosts and paths, muted; wraps at slashes."
+      },
+      "label-numeric": {
+        "displayName": "Label Numeric (Mono)",
+        "purpose": "Timeline year ranges, tabular figures; muted until the entry is lit, then ink."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Name rise and arrow travel."
+      },
+      {
+        "name": "name-rise",
+        "value": "1.2s ease-out-expo, translateY(105%) to 0, 150ms + 90ms per word",
+        "purpose": "Each word of the name rises from its mask on load."
+      },
+      {
+        "name": "scroll-intro",
+        "value": "200svh track, sticky 100svh stage, progress written to --p (0 to 1)",
+        "purpose": "Drives hairline growth (offset 0.07 per cell), crosshair fade-up (from ~55%), and the fan's travel, shrink and dim (smoothstep)."
+      },
+      {
+        "name": "fan-idle",
+        "value": "continuous slow turn and pulsing tip dots; paused when the tab is hidden",
+        "purpose": "The shader fan's ambient life. Provisional."
+      },
+      {
+        "name": "spine-light",
+        "value": "head follows a reading line at 62% of viewport height, pushed to 100% over the last half-screen of scroll; eased per frame; sparks move with scroll position; rests when the head settles",
+        "purpose": "Timeline signature motion and its only reveal: marks the reader's place on the spine and lights entries (and finally the closing crosshair) as the head passes. No ambient animation; runs only while scrolling settles, the section is visible and the tab is shown."
+      },
+      {
+        "name": "entry-lit",
+        "value": "node and years color to ink 400ms ease-out; tenure line scaleX 0 to 1 over 1s ease-out-expo",
+        "purpose": "An entry switching from unlit to lit."
+      },
+      {
+        "name": "hover-fill",
+        "value": "160ms ease-out",
+        "purpose": "Link cell background and arrow color change."
+      },
+      {
+        "name": "arrow-travel",
+        "value": "240ms ease-out-expo, translate(3px, -3px)",
+        "purpose": "Arrow moves up-right on link hover and focus."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "no scroll room, non-sticky stage, --p: 1, still fan with no fade-in, no rise, no spine light (timeline fully lit), instant hover",
+        "purpose": "Shows the finished layout with nothing moving."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "720px",
+        "purpose": "At and below, the card and the timeline collapse to one column; the empty cell hides and the fan rests in the name block's top-right."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Link Cell",
+      "kind": "card",
+      "refersTo": "link-cell",
+      "description": "A whole grid cell as a link: label and arrow share the top row, the mono host sits 8px under the label, and the empty space falls below; hover fills the cell and moves the arrow up-right.",
+      "html": "<div class=\"ds-cells\"><a class=\"ds-link-cell\" href=\"#\"><svg class=\"ds-link-arrow\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 14 14 6M7 6h7v7\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg><span class=\"ds-link-label\">GitHub</span><span class=\"ds-link-host\">github.com/smarchetti</span></a><a class=\"ds-link-cell\" href=\"#\"><svg class=\"ds-link-arrow\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 14 14 6M7 6h7v7\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg><span class=\"ds-link-label\">X</span><span class=\"ds-link-host\">x.com/smarchetti</span></a><a class=\"ds-link-cell\" href=\"#\"><svg class=\"ds-link-arrow\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 14 14 6M7 6h7v7\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg><span class=\"ds-link-label\">LinkedIn</span><span class=\"ds-link-host\">linkedin.com/in/seanmarchetti</span></a></div>",
+      "css": ".ds-cells { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line, #262626); border-left: 1px solid var(--line, #262626); background: var(--bg, #000); } .ds-link-cell { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto 1fr; gap: 8px 16px; min-height: 9rem; padding: clamp(20px, 2.4vw, 32px); border-right: 1px solid var(--line, #262626); border-bottom: 1px solid var(--line, #262626); border-radius: 0; color: var(--ink, #ededed); text-decoration: none; font-family: Geist, system-ui, sans-serif; transition: background-color 160ms ease-out; } .ds-link-cell:hover { background: var(--hover, #111); } .ds-link-cell:focus-visible { outline: 2px solid var(--ink, #ededed); outline-offset: -2px; } .ds-link-arrow { grid-column: 2; grid-row: 1; width: 20px; height: 20px; align-self: center; color: var(--muted, #a1a1a1); transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms ease-out; } .ds-link-cell:hover .ds-link-arrow, .ds-link-cell:focus-visible .ds-link-arrow { color: var(--ink, #ededed); transform: translate(3px, -3px); } .ds-link-label { grid-column: 1; grid-row: 1; line-height: 1; font-size: clamp(1.25rem, 1.9vw, 1.75rem); font-weight: 500; letter-spacing: -0.02em; } .ds-link-host { grid-column: 1 / -1; grid-row: 2; align-self: start; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.8125rem; line-height: 1.4; color: var(--muted, #a1a1a1); }"
+    },
+    {
+      "name": "Name Specimen",
+      "kind": "custom",
+      "refersTo": "name-specimen",
+      "description": "The page h1: display-size Geist, one word per line, each word rising from its own mask on load, bottom-left in a full-width hairline cell.",
+      "html": "<h1 class=\"ds-name\"><span class=\"ds-word\"><span style=\"--w:0\">Sean</span> </span><span class=\"ds-word\"><span style=\"--w:1\">Marchetti</span> </span></h1>",
+      "css": ".ds-name { display: flex; flex-direction: column; justify-content: flex-end; min-height: 16rem; margin: 0; padding: clamp(20px, 2.4vw, 32px); border: 1px solid var(--line, #262626); background: var(--bg, #000); color: var(--ink, #ededed); font-family: Geist, system-ui, sans-serif; font-size: clamp(3.5rem, 12.5vw, 10rem); font-weight: 600; line-height: 0.88; letter-spacing: -0.04em; } .ds-word { display: block; overflow: clip; overflow-clip-margin: 0.1em; padding-bottom: 0.06em; margin-bottom: -0.06em; } .ds-word > span { display: block; animation: ds-rise 1.2s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: calc(150ms + var(--w) * 90ms); } @keyframes ds-rise { from { transform: translateY(105%); } } @media (prefers-reduced-motion: reduce) { .ds-word > span { animation: none; } }"
+    },
+    {
+      "name": "Hairline Frame with Crosshairs",
+      "kind": "custom",
+      "refersTo": "crosshair",
+      "description": "The framed grid at the end of the scroll intro: 1px hairlines shared between cells and 15px plus marks centered on the outer corners. On the page, line length and crosshair opacity are driven by scroll progress.",
+      "html": "<div class=\"ds-frame\"><div class=\"ds-frame-cell\"></div><div class=\"ds-frame-cell\"></div><div class=\"ds-frame-cell\"></div><div class=\"ds-frame-cell\"></div><div class=\"ds-frame-cell\"></div><svg class=\"ds-mark\" style=\"left:0%;top:0%\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><svg class=\"ds-mark\" style=\"left:100%;top:0%\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><svg class=\"ds-mark\" style=\"left:0%;top:100%\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><svg class=\"ds-mark\" style=\"left:100%;top:100%\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg></div>",
+      "css": ".ds-frame { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 6rem 4rem; margin: 16px; background: var(--bg, #000); border-top: 1px solid var(--line, #262626); border-left: 1px solid var(--line, #262626); } .ds-frame-cell { border-right: 1px solid var(--line, #262626); border-bottom: 1px solid var(--line, #262626); } .ds-frame-cell:first-child { grid-column: 1 / -1; } .ds-mark { position: absolute; width: 15px; height: 15px; color: var(--mark, #5c5c5c); translate: -50% -50%; }"
+    },
+    {
+      "name": "Work Timeline",
+      "kind": "custom",
+      "refersTo": "timeline-entry",
+      "description": "Section heading, then an ordered list on the four-column grid. A spine runs from the card frame's corner to the timeline's bottom; crosshair nodes mark each entry and a closing crosshair ends it (crosshair gray until the light reaches the end). Company and one muted title line across columns 2-4; mono tabular years placed into column 1. Lit entries (the default) show an ink node, ink years and an ink tenure line sized by months in the job; the first entry here is shown unlit for comparison.",
+      "html": "<section class=\"ds-work\" data-armed><h2 class=\"ds-work-title\">Work</h2><ol class=\"ds-timeline\"><li class=\"ds-entry\" style=\"--t:0.11\"><span class=\"ds-tenure\" aria-hidden=\"true\"></span><svg class=\"ds-mark\" style=\"left:0;top:0\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><div class=\"ds-job\"><h3 class=\"ds-company\">Red Ventures</h3><p class=\"ds-role\">SVP of Engineering &amp; Head of Tech, The Points Guy</p></div><span class=\"ds-years\">2025 – Now</span></li><li class=\"ds-entry\" data-lit style=\"--t:0.42\"><span class=\"ds-tenure\" aria-hidden=\"true\"></span><svg class=\"ds-mark\" style=\"left:0;top:0\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><div class=\"ds-job\"><h3 class=\"ds-company\">Meta</h3><p class=\"ds-role\">Engineering Manager</p></div><span class=\"ds-years\">2020 – 2025</span></li><li class=\"ds-entry\" data-lit style=\"--t:1\"><span class=\"ds-tenure\" aria-hidden=\"true\"></span><svg class=\"ds-mark\" style=\"left:0;top:0\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg><div class=\"ds-job\"><h3 class=\"ds-company\">Hess Corporation</h3><p class=\"ds-role\">Intern<span aria-hidden=\"true\"> → </span><span class=\"ds-sr-only\"> to </span>Team Lead</p></div><span class=\"ds-years\">2003 – 2013</span></li></ol><div class=\"ds-timeline-end\" data-lit><svg class=\"ds-mark\" style=\"left:0;top:0\" viewBox=\"0 0 15 15\" aria-hidden=\"true\"><path d=\"M7.5 0v15M0 7.5h15\" stroke=\"currentColor\" stroke-width=\"1\"/></svg></div></section>",
+      "css": ".ds-work { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); padding: 48px 24px; background: var(--bg, #000); color: var(--ink, #ededed); font-family: Geist, system-ui, sans-serif; } .ds-work-title { grid-column: 1 / -1; margin: 0 0 clamp(32px, 4vw, 56px); padding-inline: clamp(20px, 2.4vw, 32px); font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 600; line-height: 0.95; letter-spacing: -0.04em; } .ds-timeline { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; margin: 0; padding: 0; list-style: none; border-bottom: 1px solid var(--line, #262626); } .ds-entry { position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; padding-block: clamp(24px, 3vw, 40px); } .ds-entry::before { content: ''; position: absolute; inset: 0 0 auto; height: 1px; background: var(--line, #262626); } .ds-years { grid-column: 1; grid-row: 1; padding-inline: clamp(20px, 2.4vw, 32px); padding-top: 0.35em; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.8125rem; line-height: 1.6; font-variant-numeric: tabular-nums; color: var(--ink, #ededed); transition: color 400ms ease-out; } .ds-job { grid-column: 2 / -1; grid-row: 1; padding-inline: clamp(20px, 2.4vw, 32px); } .ds-company { margin: 0; font-size: clamp(1.5rem, 2.4vw, 2.25rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; } .ds-role { margin: 8px 0 0; font-size: 1.0625rem; line-height: 1.5; color: var(--muted, #a1a1a1); } .ds-timeline-end { position: relative; grid-column: 1 / -1; translate: 0 -1px; } .ds-mark { position: absolute; width: 15px; height: 15px; color: var(--ink, #ededed); transition: color 400ms ease-out; translate: -50% -50%; } .ds-work::before { content: ''; position: absolute; top: 0; bottom: 48px; left: 24px; width: 1px; background: var(--line, #262626); } .ds-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } .ds-tenure { position: absolute; top: 0; left: 0; width: calc(var(--t, 0) * 100%); height: 1px; background: var(--ink, #ededed); opacity: 0.6; transform-origin: left; transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1); } .ds-work[data-armed] .ds-entry:not([data-lit]) .ds-tenure { transform: scaleX(0); } .ds-work[data-armed] .ds-entry:not([data-lit]) > .ds-mark { color: var(--mark, #5c5c5c); } .ds-work[data-armed] .ds-entry:not([data-lit]) .ds-years { color: var(--muted, #a1a1a1); } .ds-work[data-armed] .ds-timeline-end:not([data-lit]) .ds-mark { color: var(--mark, #5c5c5c); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Hairline Specimen",
+    "overview": "The page is a type specimen pinned inside a drafting frame. One name, set very large and tight in Geist, sits in the upper cell of a grid ruled with one-pixel lines; below it is a row of cells that are themselves the links. The grammar is Vercel's: an achromatic ground, near-white ink, a single gray for secondary text, hairlines that read as structure rather than decoration, and small plus-sign crosshairs where lines meet.\n\nThe frame is assembled by scrolling. The first screen opens on the name and links over a slowly turning fan of light filaments, with the grid not yet ruled. One screen of scroll draws the hairlines in from their top-left ends, fades up the corner crosshairs, and carries the fan into the grid's one empty cell, where it rests. Below the frame, a Work timeline continues the same four-column grid. A spine hairline drops from the card frame's bottom-left corner to the end of the timeline, so the card and the timeline read as one frame.\n\nDensity is deliberately low. The grid does the composing, so nothing floats: every element belongs to a cell or a timeline row, every region is bounded by a hairline, and the empty cell holds only the fan. Color accents, radius and shadow are absent; hierarchy comes from scale, weight and the gray step between ink and muted. Both color schemes are first-class: the light scheme mirrors the dark one role for role through `prefers-color-scheme`, and the fan reads its color from the current ink.",
+    "keyCharacteristics": [
+      "Achromatic palette; no accent color. The fan is drawn in ink.",
+      "One-pixel hairlines define all structure; crosshairs mark corners and timeline nodes.",
+      "Zero radius, zero shadow.",
+      "Geist for names, headings and labels; Geist Mono for hosts and years.",
+      "Whole cells are the interactive targets; hover fills the cell and moves the arrow up and right.",
+      "Scroll drives the intro: hairlines grow, crosshairs fade up, the fan folds into the empty cell.",
+      "In the timeline, a light travels down the spine with the reader and lights each entry it passes."
+    ],
+    "rules": [
+      {
+        "name": "The No Accent Rule",
+        "body": "There is no brand hue. Emphasis comes from scale and from the ink/muted step, never from color. Even the shader is monochrome ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mirrored Scheme Rule",
+        "body": "Every color role is defined in both schemes as a custom property (`--bg`, `--ink`, `--muted`, `--line`, `--mark`, `--hover`). Components, and the shader, read the property rather than a literal, so they flip with the scheme.",
+        "section": "colors"
+      },
+      {
+        "name": "The Inverted Selection Rule",
+        "body": "Text selection swaps ground and ink, so selection stays inside the two-value palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Means Data Rule",
+        "body": "Geist Mono appears only for addresses (hosts, paths) and years. Names, headings and titles stay in Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Specimen Rule",
+        "body": "The display size is reserved for the name. Section headings stop at half of it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Empty Cell Rule",
+        "body": "The unfilled cell belongs to the fan. Keep it bounded and free of copy.",
+        "section": "layout"
+      },
+      {
+        "name": "The Line Not Shadow Rule",
+        "body": "Separate regions with a one-pixel hairline in `hairline`, never with a shadow, a card or a background block.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reference the scheme custom properties (`--bg`, `--ink`, `--muted`, `--line`, `--mark`, `--hover`) and define any new role in both schemes.",
+      "**Do** bound every new region with 1px `hairline` rules that join the existing grid lines or the timeline spine.",
+      "**Do** mark line junctions that matter (frame corners, timeline nodes) with the 15px crosshair.",
+      "**Do** make the whole cell the hit target for a link, with the inset 2px ink focus outline.",
+      "**Do** use Geist Mono only for addresses and years, with tabular figures for years.",
+      "**Do** tie intro motion to scroll progress, and give every motion a reduced-motion state that shows the finished layout.",
+      "**Do** make the lit state the default and let script arm the unlit state, so nothing reads as missing without the light."
+    ],
+    "donts": [
+      "**Don't** add an accent color; hierarchy stays achromatic, including the shader.",
+      "**Don't** round corners or add shadows.",
+      "**Don't** put copy in the empty cell; it is the fan's resting place.",
+      "**Don't** set a second element at display size; section headings stop at Headline.",
+      "**Don't** hide the links behind the intro; they are visible from the first frame."
+    ]
+  }
+}

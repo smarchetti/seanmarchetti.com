@@ -1,2 +1,35 @@
 @import "@ui-sdk/core/layer.css";
 @import "tailwindcss";
+
+:root {
+  color-scheme: dark light;
+  --bg: #000;
+  --ink: #ededed;
+  --muted: #a1a1a1;
+  --line: #262626;
+  --mark: #5c5c5c;
+  --hover: #111;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fff;
+    --ink: #171717;
+    --muted: #666;
+    --line: #e5e5e5;
+    --mark: #a3a3a3;
+    --hover: #f5f5f5;
+  }
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-geist), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--bg);
+}
